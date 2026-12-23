@@ -120,4 +120,4 @@ ELECTRON_MIRROR=https://registry.npmmirror.com/-/binary/electron ./build.sh --ar
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE License），见 [LICENSE](LICENSE)。
